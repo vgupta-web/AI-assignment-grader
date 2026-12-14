@@ -1,5 +1,6 @@
 ﻿streamlit
 pandas
+plotly
 pymupdf
 python-docx
 scikit-learn

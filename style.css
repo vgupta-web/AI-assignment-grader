@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Space+Grotesk:wght@400;600;700&display=swap');
+
+/* ==========================================
+   BASE VISIBILITY FIX (Crisp White Labels)
+   ========================================== */
+label, .stRadio label, .stRadio div[role="radiogroup"] p,
+.stTextInput label, .stSelectbox label, .stNumberInput label,
+.stTextArea label, .stFileUploader label, [data-testid="stWidgetLabel"] p {
+    color: #f8fafc !important;
+    font-weight: 600 !important;
+    font-size: 0.95rem !important;
+}
+
+/* ==========================================
+   THEME 1: TEACHER MODE (Royal Indigo & Cyber Pink + Space Grotesk)
+   ========================================== */
+body.teacher-theme, body.teacher-theme [class*="css"] {
+    font-family: 'Space Grotesk', sans-serif !important;
+}
+body.teacher-theme .stApp {
+    background: radial-gradient(circle at 12% 10%, #1e1b4b 0%, #0f172a 50%, #090d16 100%) !important;
+    color: #f8fafc !important;
+}
+body.teacher-theme .hero-banner {
+    background: linear-gradient(135deg, #4f46e5 0%, #9333ea 50%, #ec4899 100%) !important;
+    box-shadow: 0 12px 35px rgba(147, 51, 234, 0.35) !important;
+}
+body.teacher-theme .kpi-value {
+    background: linear-gradient(90deg, #38bdf8, #c084fc, #f472b6) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+}
+body.teacher-theme div.stButton > button[kind="primary"] {
+    background: linear-gradient(90deg, #4f46e5 0%, #ec4899 100%) !important;
+    box-shadow: 0 6px 20px rgba(236, 72, 153, 0.35) !important;
+}
+body.teacher-theme .stTabs [aria-selected="true"] {
+    background: linear-gradient(90deg, #4f46e5, #9333ea) !important;
+}
+
+/* ==========================================
+   THEME 2: STUDENT MODE (Emerald Mint & Teal + Outfit Font)
+   ========================================== */
+body.student-theme, body.student-theme [class*="css"] {
+    font-family: 'Outfit', sans-serif !important;
+}
+body.student-theme .stApp {
+    background: radial-gradient(circle at 12% 10%, #064e3b 0%, #022c22 45%, #071318 100%) !important;
+    color: #ecfdf5 !important;
+}
+body.student-theme section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, rgba(6, 78, 59, 0.85) 0%, rgba(2, 44, 34, 0.95) 100%) !important;
+    border-right: 1px solid rgba(52, 211, 153, 0.25) !important;
+}
+body.student-theme .hero-banner {
+    background: linear-gradient(135deg, #059669 0%, #10b981 50%, #06b6d4 100%) !important;
+    box-shadow: 0 12px 35px rgba(16, 185, 129, 0.35) !important;
+}
+body.student-theme .kpi-card {
+    background: rgba(6, 78, 59, 0.45) !important;
+    border: 1px solid rgba(52, 211, 153, 0.25) !important;
+}
+body.student-theme .kpi-card:hover {
+    box-shadow: 0 10px 25px rgba(16, 185, 129, 0.25) !important;
+    border-color: rgba(52, 211, 153, 0.6) !important;
+}
+body.student-theme .kpi-value {
+    background: linear-gradient(90deg, #6ee7b7, #34d399, #22d3ee) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+}
+body.student-theme div.stButton > button[kind="primary"] {
+    background: linear-gradient(90deg, #059669 0%, #06b6d4 100%) !important;
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.35) !important;
+}
+body.student-theme .stTabs [aria-selected="true"] {
+    background: linear-gradient(90deg, #059669, #10b981) !important;
+}
+
+/* ==========================================
+   SHARED GLASSMORPHISM CARDS & BADGES
+   ========================================== */
+.hero-banner {
+    padding: 1.8rem 2.2rem;
+    border-radius: 22px;
+    margin-bottom: 1.5rem;
+    color: white;
+    transition: all 0.35s ease;
+}
+.hero-banner h1 {
+    margin: 0;
+    font-size: 2.1rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+.hero-banner p {
+    margin: 0.4rem 0 0 0;
+    font-size: 1rem;
+    opacity: 0.95;
+}
+
+.kpi-card {
+    background: rgba(30, 41, 59, 0.65);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(148, 163, 184, 0.22);
+    border-radius: 18px;
+    padding: 1.2rem 1.4rem;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    margin-bottom: 0.8rem;
+}
+.kpi-card:hover {
+    transform: translateY(-4px);
+}
+.kpi-label {
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #cbd5e1;
+    font-weight: 700;
+}
+.kpi-value {
+    font-size: 1.85rem;
+    font-weight: 800;
+    margin-top: 0.2rem;
+}
+
+.pill-purple {
+    display: inline-block;
+    background: rgba(168, 85, 247, 0.25);
+    color: #f3e8ff;
+    border: 1px solid rgba(168, 85, 247, 0.6);
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+.pill-mint {
+    display: inline-block;
+    background: rgba(16, 185, 129, 0.25);
+    color: #d1fae5;
+    border: 1px solid rgba(16, 185, 129, 0.6);
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+.pill-danger {
+    display: inline-block;
+    background: rgba(244, 63, 94, 0.25);
+    color: #ffe4e6;
+    border: 1px solid rgba(244, 63, 94, 0.65);
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.forensic-card {
+    background: linear-gradient(135deg, rgba(225, 29, 72, 0.2) 0%, rgba(124, 58, 237, 0.2) 100%);
+    border-left: 5px solid #f43f5e;
+    border: 1px solid rgba(244, 63, 94, 0.4);
+    border-radius: 16px;
+    padding: 1.2rem 1.5rem;
+    margin-bottom: 1rem;
+}
+
+div.stButton > button[kind="primary"] {
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+    color: white !important;
+    padding: 0.55rem 1.2rem;
+}
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 10px;
+    background-color: rgba(15, 23, 42, 0.65);
+    padding: 6px;
+    border-radius: 14px;
+}
+.stTabs [data-baseweb="tab"] {
+    border-radius: 10px;
+    padding: 8px 18px;
+    font-weight: 700;
+    color: #e2e8f0 !important;
+}
+.stTabs [aria-selected="true"] {
+    color: white !important;
+}
